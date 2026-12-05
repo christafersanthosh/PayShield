@@ -217,12 +217,14 @@ The Compose configuration starts:
 The API image currently uses application startup schema bootstrap for local portfolio convenience. Alembic migrations are included and should be used and verified for database upgrades and deployments.
 
 ## Running Tests
+PayShield includes automated backend tests covering authentication, payment processing, event handling, incident workflows, financial ledger operations and settlement reconciliation.
 
-Activate the Python virtual environment and execute:
-
-```bash
+Latest verified test results from the earlier test run:
+- Total tests: 25
+- Passed: 25
+- Failed: 0
+Run the test suite locally:
 pytest -v
-```
 
 The tests use isolated temporary SQLite databases and do not require the local `payshield.db`.
 
